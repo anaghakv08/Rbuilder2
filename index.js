@@ -15,7 +15,7 @@ const middleware =JSONServer.defaults()
 const router=JSONServer.router("db.json")
 
 //4. define port to run the server 
-const PORT=3000
+const PORT=3000 || process.env.PORT
 
 //5.use middleware
 
