@@ -1,0 +1,68 @@
+{
+  "all-resumes": [
+    {
+      "id": "1990",
+      "profesionlData": {
+        "name": "Anagha kv",
+        "jobTitle": "Web Developer",
+        "location": "Kochi",
+        "email": "anagha123@gmail.com",
+        "phone": "8590808622",
+        "github": "github.com",
+        "linkedIn": "linkedin.com",
+        "portfolio": "profile.com"
+      },
+      "educationData": {
+        "course": "Bsc Computer Science",
+        "college": "People's Co-operative arts & science college Munnad",
+        "university": "Kannur university",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "Mearn-stack",
+        "company": "Luminar Technolab",
+        "jobLocation": "kakkanad",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "id": "44a6",
+      "profesionlData": {
+        "name": "Anagha kv",
+        "jobTitle": "webdeveloper",
+        "location": "kochi",
+        "email": "anagha123@gmail.com",
+        "phone": "7896541230",
+        "github": "github.com",
+        "linkedIn": "linkedin.com",
+        "portfolio": "profile.com"
+      },
+      "educationData": {
+        "course": "cs",
+        "college": "munnad",
+        "university": "kannur",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "mearn",
+        "company": "luminar",
+        "jobLocation": "kakkanad",
+        "duration": "6 months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    }
+  ]
+}
